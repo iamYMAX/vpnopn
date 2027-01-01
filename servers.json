@@ -1,24 +1,13 @@
 [
   {
-    "hostname": "public-vpn-71",
-    "ip": "219.100.37.25",
-    "country": "Japan",
-    "country_code": "JP",
-    "score": 2858043.0,
-    "ping_ms": 12.0,
-    "speed": 299744321.0,
-    "sessions": 90,
-    "file": "configs/public-vpn-71.ovpn"
-  },
-  {
     "hostname": "public-vpn-160",
     "ip": "219.100.37.124",
     "country": "Japan",
     "country_code": "JP",
     "score": 2839108.0,
-    "ping_ms": 16.0,
-    "speed": 222530948.0,
-    "sessions": 156,
+    "ping_ms": 20.0,
+    "speed": 180538621.0,
+    "sessions": 137,
     "file": "configs/public-vpn-160.ovpn"
   },
   {
@@ -27,9 +16,9 @@
     "country": "Japan",
     "country_code": "JP",
     "score": 2833369.0,
-    "ping_ms": 20.0,
-    "speed": 399698588.0,
-    "sessions": 131,
+    "ping_ms": 12.0,
+    "speed": 328508505.0,
+    "sessions": 123,
     "file": "configs/public-vpn-185.ovpn"
   },
   {
@@ -39,9 +28,20 @@
     "country_code": "JP",
     "score": 2734821.0,
     "ping_ms": 8.0,
-    "speed": 273823327.0,
+    "speed": 219950992.0,
     "sessions": 82,
     "file": "configs/public-vpn-133.ovpn"
+  },
+  {
+    "hostname": "public-vpn-71",
+    "ip": "219.100.37.25",
+    "country": "Japan",
+    "country_code": "JP",
+    "score": 2723284.0,
+    "ping_ms": 28.0,
+    "speed": 234134872.0,
+    "sessions": 72,
+    "file": "configs/public-vpn-71.ovpn"
   },
   {
     "hostname": "public-vpn-198",
@@ -49,9 +49,9 @@
     "country": "Japan",
     "country_code": "JP",
     "score": 2586353.0,
-    "ping_ms": 16.0,
-    "speed": 812048772.0,
-    "sessions": 192,
+    "ping_ms": 15.0,
+    "speed": 675905483.0,
+    "sessions": 170,
     "file": "configs/public-vpn-198.ovpn"
   },
   {
@@ -59,10 +59,10 @@
     "ip": "219.100.37.177",
     "country": "Japan",
     "country_code": "JP",
-    "score": 2505335.0,
-    "ping_ms": 30.0,
-    "speed": 1281922136.0,
-    "sessions": 168,
+    "score": 2578988.0,
+    "ping_ms": 23.0,
+    "speed": 920388650.0,
+    "sessions": 203,
     "file": "configs/public-vpn-182.ovpn"
   },
   {
@@ -70,10 +70,10 @@
     "ip": "219.100.37.171",
     "country": "Japan",
     "country_code": "JP",
-    "score": 2490204.0,
-    "ping_ms": 15.0,
-    "speed": 320919720.0,
-    "sessions": 77,
+    "score": 2500630.0,
+    "ping_ms": 19.0,
+    "speed": 282837169.0,
+    "sessions": 87,
     "file": "configs/public-vpn-235.ovpn"
   },
   {
@@ -81,10 +81,10 @@
     "ip": "219.100.37.194",
     "country": "Japan",
     "country_code": "JP",
-    "score": 2378647.0,
-    "ping_ms": 26.0,
-    "speed": 391906252.0,
-    "sessions": 77,
+    "score": 2453685.0,
+    "ping_ms": 9.0,
+    "speed": 380484948.0,
+    "sessions": 73,
     "file": "configs/public-vpn-196.ovpn"
   },
   {
@@ -93,9 +93,9 @@
     "country": "Japan",
     "country_code": "JP",
     "score": 2270789.0,
-    "ping_ms": 12.0,
-    "speed": 708800315.0,
-    "sessions": 123,
+    "ping_ms": 19.0,
+    "speed": 537640273.0,
+    "sessions": 135,
     "file": "configs/public-vpn-105.ovpn"
   },
   {
@@ -103,10 +103,10 @@
     "ip": "219.100.37.225",
     "country": "Japan",
     "country_code": "JP",
-    "score": 2077649.0,
-    "ping_ms": 11.0,
-    "speed": 255804446.0,
-    "sessions": 21,
+    "score": 2074977.0,
+    "ping_ms": 13.0,
+    "speed": 207052510.0,
+    "sessions": 18,
     "file": "configs/public-vpn-53.ovpn"
   },
   {
@@ -115,9 +115,9 @@
     "country": "Japan",
     "country_code": "JP",
     "score": 1972944.0,
-    "ping_ms": 11.0,
-    "speed": 269799566.0,
-    "sessions": 127,
+    "ping_ms": 13.0,
+    "speed": 174765942.0,
+    "sessions": 156,
     "file": "configs/public-vpn-201.ovpn"
   },
   {
@@ -125,10 +125,10 @@
     "ip": "219.100.37.28",
     "country": "Japan",
     "country_code": "JP",
-    "score": 1847780.0,
-    "ping_ms": 25.0,
-    "speed": 257875966.0,
-    "sessions": 138,
+    "score": 1900311.0,
+    "ping_ms": 13.0,
+    "speed": 236066751.0,
+    "sessions": 109,
     "file": "configs/public-vpn-81.ovpn"
   },
   {
@@ -137,9 +137,9 @@
     "country": "Japan",
     "country_code": "JP",
     "score": 1728682.0,
-    "ping_ms": 20.0,
-    "speed": 247390190.0,
-    "sessions": 214,
+    "ping_ms": 17.0,
+    "speed": 194758705.0,
+    "sessions": 209,
     "file": "configs/public-vpn-219.ovpn"
   },
   {
@@ -147,54 +147,65 @@
     "ip": "219.100.37.27",
     "country": "Japan",
     "country_code": "JP",
-    "score": 1645107.0,
-    "ping_ms": 19.0,
-    "speed": 226077113.0,
-    "sessions": 75,
+    "score": 1650621.0,
+    "ping_ms": 11.0,
+    "speed": 207142455.0,
+    "sessions": 83,
     "file": "configs/public-vpn-79.ovpn"
   },
   {
-    "hostname": "vpn104717671",
-    "ip": "36.13.6.150",
+    "hostname": "vpn110639311",
+    "ip": "106.153.16.152",
     "country": "Japan",
     "country_code": "JP",
-    "score": 1544624.0,
-    "ping_ms": 4.0,
-    "speed": 77451563.0,
-    "sessions": 102,
-    "file": "configs/vpn104717671.ovpn"
+    "score": 1582608.0,
+    "ping_ms": 13.0,
+    "speed": 71745500.0,
+    "sessions": 81,
+    "file": "configs/vpn110639311.ovpn"
   },
   {
-    "hostname": "vpn810318235",
-    "ip": "124.209.182.165",
+    "hostname": "vpn678504843",
+    "ip": "219.104.84.18",
     "country": "Japan",
     "country_code": "JP",
-    "score": 1513371.0,
-    "ping_ms": 10.0,
-    "speed": 79825515.0,
-    "sessions": 32,
-    "file": "configs/vpn810318235.ovpn"
+    "score": 1544609.0,
+    "ping_ms": 1.0,
+    "speed": 323265832.0,
+    "sessions": 82,
+    "file": "configs/vpn678504843.ovpn"
   },
   {
-    "hostname": "vpn368196031",
-    "ip": "223.133.172.21",
+    "hostname": "vpn434802815",
+    "ip": "122.222.94.18",
     "country": "Japan",
     "country_code": "JP",
-    "score": 1506577.0,
-    "ping_ms": 9.0,
-    "speed": 269653659.0,
-    "sessions": 79,
-    "file": "configs/vpn368196031.ovpn"
+    "score": 1518241.0,
+    "ping_ms": 13.0,
+    "speed": 204392812.0,
+    "sessions": 39,
+    "file": "configs/vpn434802815.ovpn"
+  },
+  {
+    "hostname": "vpn304821056",
+    "ip": "114.159.183.130",
+    "country": "Japan",
+    "country_code": "JP",
+    "score": 1497080.0,
+    "ping_ms": 22.0,
+    "speed": 140192508.0,
+    "sessions": 67,
+    "file": "configs/vpn304821056.ovpn"
   },
   {
     "hostname": "vpn449287030",
     "ip": "118.20.59.121",
     "country": "Japan",
     "country_code": "JP",
-    "score": 1499088.0,
-    "ping_ms": 5.0,
-    "speed": 181120052.0,
-    "sessions": 59,
+    "score": 1495941.0,
+    "ping_ms": 4.0,
+    "speed": 148280270.0,
+    "sessions": 54,
     "file": "configs/vpn449287030.ovpn"
   },
   {
@@ -202,21 +213,10 @@
     "ip": "218.158.184.161",
     "country": "Korea Republic of",
     "country_code": "KR",
-    "score": 1481967.0,
+    "score": 1490492.0,
     "ping_ms": 30.0,
-    "speed": 386884094.0,
-    "sessions": 60,
+    "speed": 394802920.0,
+    "sessions": 73,
     "file": "configs/vpn136524379.ovpn"
-  },
-  {
-    "hostname": "vpn260016517",
-    "ip": "121.186.186.97",
-    "country": "Korea Republic of",
-    "country_code": "KR",
-    "score": 1475811.0,
-    "ping_ms": 27.0,
-    "speed": 48043627.0,
-    "sessions": 67,
-    "file": "configs/vpn260016517.ovpn"
   }
 ]
